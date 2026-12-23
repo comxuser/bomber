@@ -1,0 +1,10 @@
+selfhost/
+*.md
+.git/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vercel/
+.env
